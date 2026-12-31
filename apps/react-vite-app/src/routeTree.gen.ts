@@ -66,11 +66,7 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    | '/'
-    | '/roster/new'
-    | '/roster/'
-    | '/roster/$id/edit'
-    | '/roster/$id/'
+    '/' | '/roster/new' | '/roster/' | '/roster/$id/edit' | '/roster/$id/'
   fileRoutesByTo: FileRoutesByTo
   to: '/' | '/roster/new' | '/roster' | '/roster/$id/edit' | '/roster/$id'
   id:
