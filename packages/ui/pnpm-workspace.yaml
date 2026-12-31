@@ -1,7 +1,0 @@
-saveExact: true
-pmOnFail: download
-allowBuilds:
-  esbuild: true
-
-overrides:
-  "@joshwooding/vite-plugin-react-docgen-typescript>glob": "15.0.20"

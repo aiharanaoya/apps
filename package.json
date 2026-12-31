@@ -1,0 +1,21 @@
+{
+	"name": "@aiharanaoya/apps",
+	"private": true,
+	"packageManager": "pnpm@11.22.0",
+	"scripts": {
+		"dev": "pnpm -r --parallel --filter './apps/**' run dev",
+		"dev:react": "pnpm --filter react-vite-app dev",
+		"dev:hono": "pnpm --parallel --filter @app/frontend --filter @app/backend run dev",
+		"catalog": "pnpm --filter @aiharanaoya/ui catalog",
+		"storybook": "pnpm --filter @aiharanaoya/ui storybook",
+		"storybook:build": "pnpm --filter @aiharanaoya/ui storybook:build",
+		"build": "pnpm -r run build",
+		"test": "pnpm -r run test",
+		"typecheck": "pnpm -r run typecheck",
+		"lint": "biome check .",
+		"lint:fix": "biome check --write ."
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.12"
+	}
+}
