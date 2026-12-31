@@ -8,10 +8,6 @@ export default defineConfig({
 		alias: { '@': resolve(import.meta.dirname, 'src') },
 		tsconfigPaths: true,
 	},
-	build: {
-		outDir: 'src/catalog/dist',
-		emptyOutDir: true,
-	},
 	test: {
 		environment: 'happy-dom',
 		setupFiles: ['./src/testing/setupTestingLibrary'],
