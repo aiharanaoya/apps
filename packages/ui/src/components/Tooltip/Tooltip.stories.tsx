@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Tooltip } from './Tooltip';
 
-const meta = {
+const meta: Meta<typeof Tooltip> = {
 	component: Tooltip,
 	args: {
 		content: 'ツールチップのテキスト',
@@ -14,7 +14,7 @@ const meta = {
 			</div>
 		),
 	],
-} satisfies Meta<typeof Tooltip>;
+};
 
 export default meta;
 type Story = StoryObj<typeof meta>;
