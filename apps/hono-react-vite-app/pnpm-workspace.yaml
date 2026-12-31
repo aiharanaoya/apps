@@ -3,7 +3,7 @@ packages:
 
 catalog:
   typescript: "7.0.2"
-  hono: "4.13.3"
+  hono: "4.13.28"
 
 onlyBuiltDependencies:
   - workerd
@@ -17,3 +17,6 @@ allowBuilds:
   esbuild: true
   sharp: true
   workerd: true
+
+overrides:
+  "miniflare>ws": "8.23.4"
