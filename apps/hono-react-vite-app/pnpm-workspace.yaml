@@ -1,0 +1,22 @@
+packages:
+  - "apps/*"
+
+catalog:
+  typescript: "7.0.2"
+  hono: "4.13.28"
+
+onlyBuiltDependencies:
+  - workerd
+
+saveExact: true
+pmOnFail: download
+minimumReleaseAgeExclude:
+  - "@aiharanaoya/ui"
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+
+overrides:
+  "miniflare>ws": "8.23.4"

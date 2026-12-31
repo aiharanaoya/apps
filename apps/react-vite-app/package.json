@@ -1,0 +1,40 @@
+{
+	"name": "react-vite-app",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc -b && vite build",
+		"preview": "vite preview",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check",
+		"lint:fix": "biome check --write",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@aiharanaoya/ui": "0.2.1",
+		"@tanstack/react-router": "1.170.31",
+		"lucide-react": "1.33.0",
+		"react": "19.2.8",
+		"react-dom": "19.2.8"
+	},
+	"devDependencies": {
+		"@tanstack/router-plugin": "1.168.34",
+		"@biomejs/biome": "2.5.9",
+		"@tailwindcss/vite": "4.3.3",
+		"@testing-library/jest-dom": "7.0.1",
+		"@testing-library/react": "16.3.2",
+		"@testing-library/user-event": "14.6.5",
+		"@types/react": "19.2.18",
+		"@types/react-dom": "19.2.4",
+		"@vitejs/plugin-react-swc": "4.3.3",
+		"happy-dom": "21.0.4",
+		"tailwindcss": "4.3.3",
+		"typescript": "7.0.2",
+		"vite": "8.2.6",
+		"vite-tsconfig-paths": "6.1.1",
+		"vitest": "4.1.12"
+	},
+	"packageManager": "pnpm@11.22.0"
+}
