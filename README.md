@@ -13,12 +13,12 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-| 開発対象 | 個別起動 | URL |
-| --- | --- | --- |
-| [選手管理](apps/react-vite-app/) | `pnpm dev:react` | http://localhost:5173 |
-| [メッセージボード](apps/hono-react-vite-app/frontend/) と [Hono API](apps/hono-react-vite-app/backend/) | `pnpm dev:hono` | http://localhost:5174 と http://localhost:8787/api/messages |
-| [UIカタログ](packages/ui/src/catalog/) | `pnpm catalog` | http://localhost:5175 |
-| [Storybook](packages/ui/.storybook/) | `pnpm storybook` | http://localhost:6006 |
+| 開発対象                                                                                                | 個別起動         | URL                                                         |
+| ------------------------------------------------------------------------------------------------------- | ---------------- | ----------------------------------------------------------- |
+| [選手管理](apps/react-vite-app/)                                                                        | `pnpm dev:react` | http://localhost:5173                                       |
+| [メッセージボード](apps/hono-react-vite-app/frontend/) と [Hono API](apps/hono-react-vite-app/backend/) | `pnpm dev:hono`  | http://localhost:5174 と http://localhost:8787/api/messages |
+| [UIカタログ](packages/ui/src/catalog/)                                                                  | `pnpm catalog`   | http://localhost:5175                                       |
+| [Storybook](packages/ui/.storybook/)                                                                    | `pnpm storybook` | http://localhost:6006                                       |
 
 `pnpm dev` は2つの画面とAPIを起動します。UIカタログとStorybookは別のターミナルで起動できます。
 
@@ -34,14 +34,14 @@ pnpm dev
 
 ## 検証とビルド
 
-| コマンド | 実行内容 |
-| --- | --- |
-| `pnpm lint` | Biomeによる書式とコードの確認 |
-| `pnpm typecheck` | 全パッケージの型チェック |
-| `pnpm test` | 選手管理・Hono API・共通UIのVitest |
-| `pnpm build` | 両フロントエンドとUIカタログの本番ビルド、Workerの型チェック |
-| `pnpm storybook:build` | Storybookの静的ビルド |
-| `pnpm audit` | 依存パッケージの脆弱性確認 |
+| コマンド               | 実行内容                                                     |
+| ---------------------- | ------------------------------------------------------------ |
+| `pnpm lint`            | Biomeによる書式とコードの確認                                |
+| `pnpm typecheck`       | 全パッケージの型チェック                                     |
+| `pnpm test`            | 選手管理・Hono API・共通UIのVitest                           |
+| `pnpm build`           | 両フロントエンドとUIカタログの本番ビルド、Workerの型チェック |
+| `pnpm storybook:build` | Storybookの静的ビルド                                        |
+| `pnpm audit`           | 依存パッケージの脆弱性確認                                   |
 
 各フロントエンドの出力先はそれぞれの `dist/`、UIカタログは `packages/ui/src/catalog/dist/`、Storybookは `packages/ui/storybook-static/` です。[CI](.github/workflows/ci.yml) は検証のみを行い、デプロイやパッケージ公開は行いません。
 
