@@ -9,8 +9,7 @@
 			"!!**/.wrangler",
 			"!!**/.tanstack",
 			"!**/routeTree.gen.ts",
-			"!**/pnpm-lock.yaml",
-			"!apps/react-vite-app/src/styles/global.css"
+			"!**/pnpm-lock.yaml"
 		]
 	},
 	"linter": {
@@ -26,6 +25,9 @@
 	"css": {
 		"formatter": {
 			"quoteStyle": "single"
+		},
+		"parser": {
+			"tailwindDirectives": true
 		}
 	},
 	"assist": {
