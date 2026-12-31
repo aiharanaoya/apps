@@ -1,0 +1,27 @@
+{
+	"name": "@app/backend",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"dev": "wrangler dev",
+		"build": "tsc --noEmit",
+		"deploy": "wrangler deploy",
+		"typecheck": "tsc --noEmit",
+		"cf-typegen": "wrangler types --env-interface CloudflareBindings",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@hono/zod-validator": "0.9.0",
+		"hono": "catalog:",
+		"zod": "4.6.7"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "5.20260821.1",
+		"typescript": "catalog:",
+		"wrangler": "4.177.0",
+		"vitest": "catalog:"
+	}
+}

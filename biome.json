@@ -1,0 +1,38 @@
+{
+	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+	"files": {
+		"includes": [
+			"**/*",
+			"!!**/node_modules",
+			"!!**/dist",
+			"!!**/storybook-static",
+			"!!**/.wrangler",
+			"!!**/.tanstack",
+			"!**/routeTree.gen.ts",
+			"!**/pnpm-lock.yaml",
+			"!apps/react-vite-app/src/styles/global.css"
+		]
+	},
+	"linter": {
+		"rules": {
+			"preset": "recommended"
+		}
+	},
+	"javascript": {
+		"formatter": {
+			"quoteStyle": "single"
+		}
+	},
+	"css": {
+		"formatter": {
+			"quoteStyle": "single"
+		}
+	},
+	"assist": {
+		"actions": {
+			"source": {
+				"organizeImports": "on"
+			}
+		}
+	}
+}

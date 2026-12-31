@@ -1,0 +1,30 @@
+{
+	"name": "@app/frontend",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite --port 5174 --strictPort",
+		"build": "tsc --noEmit && vite build",
+		"preview": "vite preview",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@aiharanaoya/ui": "workspace:*",
+		"@app/backend": "workspace:*",
+		"@tanstack/react-query": "5.101.4",
+		"@tanstack/react-router": "catalog:",
+		"hono": "catalog:",
+		"react": "catalog:",
+		"react-dom": "catalog:"
+	},
+	"devDependencies": {
+		"@tailwindcss/vite": "catalog:",
+		"@tanstack/router-plugin": "catalog:",
+		"@types/react": "catalog:",
+		"@types/react-dom": "catalog:",
+		"@vitejs/plugin-react": "catalog:",
+		"tailwindcss": "catalog:",
+		"typescript": "catalog:",
+		"vite": "catalog:"
+	}
+}
